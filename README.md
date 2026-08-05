@@ -1,4 +1,5 @@
 # RLS Career Overhaul 2.7.0 Beta CareerMP Compatability Patch Notes
+# Releases includes both the bridge itself, and a Ready To Use package.
 ## Base Goal
 - Ported RLS Career Overhaul 2.7.0 beta to work alongside my working CareerMP 0.39.24 setup.
 - Targeted BeamNG 0.39.x and BeamMP/CareerMP server use.
